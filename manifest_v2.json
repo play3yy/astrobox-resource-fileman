@@ -1,0 +1,100 @@
+{
+  "item": {
+    "id": "fileman",
+    "restype": "canopus",
+    "name": "FileMan文件管理器",
+    "description": "手环上的原生文件管理器。它提供浏览、查看、编辑、复制、移动、重命名、删除、属性、搜索和清理功能，并保留上次打开的目录与排序。\n \n- 浏览：逐层进出目录，显示路径和页码；支持四种排序（目录优先、名称、大小、时间）以及关键字过滤。\n​\n- 文件：按每块 2047 字节分块查看正文，二进制内容会抽取可读片段查看；支持整篇编辑、追加一行或清空文件，并有重命名和属性页（大小、时间、目录项数）。\n​\n- 操作：支持新建文件夹、新建文本、复制粘贴、递归删除、跨页多选和按名字批量删除。\n​\n- 搜索：从当前目录向下查找 3 层，结果可直接进入目标目录并定位文件。\n​\n- 清理：汇总 0 字节文件、空目录、安装中断残留（.upload/.part/.tmp）、日志与崩溃文件、缓存目录和同族旧版本包；分组显示数量和体积，二次确认后删除。\n \n适用于小米手环 9、9 Pro、10、10 Pro、11、Redmi Watch 6",
+    "preview": [
+      "media/63437.png",
+      "media/63436.png",
+      "media/63424.jpg"
+    ],
+    "icon": "media/63391.jpg",
+    "cover": "media/63424.jpg",
+    "author": [
+      {
+        "name": "play3",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "0.20.8",
+      "file_name": "downloads/fileman-0.20.8-redmi-watch-6-3.100.043.canopus",
+      "versionCode": 37,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "redmi-watch-6-3.100.043"
+        ]
+      }
+    },
+    "xmb10": {
+      "version": "0.20.8",
+      "file_name": "downloads/fileman-0.20.8-band-10-3.1.28.canopus",
+      "versionCode": 37,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-3.1.28"
+        ]
+      }
+    },
+    "xmb11": {
+      "version": "0.20.8",
+      "file_name": "downloads/fileman-0.20.8-band-11-4.100.179.canopus",
+      "versionCode": 37,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-11-4.100.179"
+        ]
+      }
+    },
+    "xmb10p": {
+      "version": "0.20.8",
+      "file_name": "downloads/fileman-0.20.8-band-10-pro-3.101.043.canopus",
+      "versionCode": 37,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-pro-3.101.043"
+        ]
+      }
+    },
+    "xmb9p": {
+      "version": "0.20.8",
+      "file_name": "downloads/fileman-0.20.8-band-9-pro-3.1.190.canopus",
+      "versionCode": 37,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-9-pro-3.1.190"
+        ]
+      }
+    },
+    "xmb9": {
+      "version": "0.20.8",
+      "file_name": "downloads/fileman-0.20.8-band-9-3.1.32.canopus",
+      "versionCode": 37,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-9-3.1.32"
+        ]
+      }
+    }
+  },
+  "ext": {
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "resource",
+          "id": "canopus_manager"
+        }
+      ]
+    }
+  }
+}
