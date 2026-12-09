@@ -20,21 +20,10 @@
   },
   "links": [],
   "downloads": {
-    "xmrw6": {
-      "version": "0.20.10",
-      "file_name": "downloads/watch-6-3.100.043.canopus",
-      "versionCode": 39,
-      "canopus": {
-        "abi": 2,
-        "targets": [
-          "redmi-watch-6-3.100.043"
-        ]
-      }
-    },
     "xmb10": {
-      "version": "0.20.10",
-      "file_name": "downloads/10-3.1.33.canopus",
-      "versionCode": 39,
+      "version": "0.20.11",
+      "file_name": "downloads/fileman-0.20.11-xiaomi-band-10-3.1.33.canopus",
+      "versionCode": 40,
       "canopus": {
         "abi": 2,
         "targets": [
@@ -43,9 +32,9 @@
       }
     },
     "xmb11": {
-      "version": "0.20.10",
-      "file_name": "downloads/11-4.100.188.canopus",
-      "versionCode": 39,
+      "version": "0.20.11",
+      "file_name": "downloads/fileman-0.20.11-xiaomi-band-11-4.100.188.canopus",
+      "versionCode": 40,
       "canopus": {
         "abi": 2,
         "targets": [
@@ -54,9 +43,9 @@
       }
     },
     "xmb10p": {
-      "version": "0.20.10",
-      "file_name": "downloads/10-pro-3.101.043.canopus",
-      "versionCode": 39,
+      "version": "0.20.11",
+      "file_name": "downloads/fileman-0.20.11-xiaomi-band-10-pro-3.101.043.canopus",
+      "versionCode": 40,
       "canopus": {
         "abi": 2,
         "targets": [
@@ -65,9 +54,9 @@
       }
     },
     "xmb9p": {
-      "version": "0.20.10",
-      "file_name": "downloads/9-pro-3.1.190.canopus",
-      "versionCode": 39,
+      "version": "0.20.11",
+      "file_name": "downloads/fileman-0.20.11-xiaomi-band-9-pro-3.1.190.canopus",
+      "versionCode": 40,
       "canopus": {
         "abi": 2,
         "targets": [
